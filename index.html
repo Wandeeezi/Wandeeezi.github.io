@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c19">
+  <meta name="description" content="Explore Career Quest, Wanda Khathide's interactive portfolio covering analytics engineering, education, skills and projects.">
+  <meta property="og:title" content="Career Quest | Wanda Khathide">
+  <meta property="og:description" content="Explore Wanda Khathide's career in an original pixel-art RPG world.">
+  <meta property="og:type" content="website">
+  <title>Career Quest | Wanda Khathide</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#portfolio">Skip to portfolio</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="Career Quest home"><img src="./assets/favicon.png" width="32" height="32" alt=""> Career Quest</a>
+      <nav aria-label="Primary">
+        <a href="#game">Explore</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="game" class="game-section" aria-labelledby="page-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE INTERACTIVE PORTFOLIO OF WANDA KHATHIDE</p>
+          <h1 id="page-title">Career Quest</h1>
+        </div>
+        <p class="current-role"><span>Current role</span>Intermediate Analytics Engineer <strong>· Nedbank</strong></p>
+      </div>
+
+      <div class="game-layout">
+        <div class="game-frame" id="game-frame">
+          <div class="window-bar">
+            <p><span class="status-light"></span> Questwood</p>
+            <div class="window-actions">
+              <button type="button" id="pause" disabled>Pause</button>
+              <button type="button" id="fullscreen" hidden>Fullscreen</button>
+            </div>
+          </div>
+          <div class="viewport" id="viewport" tabindex="0" aria-label="Game world. Move with WASD or arrow keys, interact with E, and pause with Escape.">
+            <canvas id="world" width="432" height="268" aria-hidden="true"></canvas>
+            <canvas id="minimap" width="108" height="67" aria-label="Mini-map of Questwood" role="img" hidden></canvas>
+            <div class="intro" id="intro">
+              <p class="eyebrow">WELCOME, TRAVELLER</p>
+              <h2>Every career<br>has a story.</h2>
+              <p>Explore Wanda’s journey through data, software and continuous learning.</p>
+              <div class="intro-actions">
+                <button id="start" class="primary" type="button">Start Exploring</button>
+                <a class="secondary" href="#portfolio">Quick Portfolio</a>
+              </div>
+            </div>
+            <span class="visually-hidden" id="landmark-status" role="status"></span>
+            <button type="button" class="interact-prompt" id="interact-prompt" hidden></button>
+          </div>
+          <div class="control-bar">
+            <span><kbd>WASD</kbd> <kbd>↑↓←→</kbd> Move</span>
+            <span><kbd>E</kbd> Interact</span>
+            <span><kbd>Esc</kbd> Pause</span>
+          </div>
+          <div class="touch-controls" id="touch-controls" hidden>
+            <div class="dpad" aria-label="Movement controls">
+              <button data-direction="up" aria-label="Move up" type="button">▲</button>
+              <button data-direction="left" aria-label="Move left" type="button">◀</button>
+              <button data-direction="down" aria-label="Move down" type="button">▼</button>
+              <button data-direction="right" aria-label="Move right" type="button">▶</button>
+            </div>
+            <button class="primary" id="touch-interact" type="button" disabled>Interact</button>
+          </div>
+          <dialog id="dialogue" aria-labelledby="dialogue-title">
+            <div class="dialogue-header">
+              <p class="eyebrow" id="dialogue-label"></p>
+              <form method="dialog"><button aria-label="Close panel" type="submit">×</button></form>
+            </div>
+            <h2 id="dialogue-title" tabindex="-1"></h2>
+            <div id="dialogue-body"></div>
+            <div class="dialogue-footer" id="dialogue-footer"></div>
+          </dialog>
+        </div>
+
+        <aside class="guide" aria-labelledby="guide-title">
+          <div class="guide-heading">
+            <p class="eyebrow">WORLD DIRECTORY</p>
+            <h2 id="guide-title">Landmarks</h2>
+          </div>
+          <nav id="landmarks" aria-label="Portfolio sections"></nav>
+          <noscript><p>The interactive map requires JavaScript.</p></noscript>
+        </aside>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio" aria-labelledby="portfolio-title">
+      <p class="eyebrow">QUICK PORTFOLIO</p>
+      <h2 id="portfolio-title" tabindex="-1">Wanda Khathide</h2>
+      <p class="portfolio-role">Intermediate Analytics Engineer at Nedbank</p>
+      <nav id="portfolio-nav" aria-label="Quick portfolio sections"></nav>
+      <div id="portfolio-sections"></div>
+      <noscript><p>Wanda Khathide is an Intermediate Analytics Engineer at Nedbank with a background in Computer Science and Informatics.</p><p><a href="https://github.com/Wandeeezi">GitHub profile</a></p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell"><span>Career Quest · Wanda Khathide</span><a href="#game">Back to Questwood</a></div>
+  </footer>
+</body>
+</html>
+
