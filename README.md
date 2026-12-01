@@ -1,6 +1,6 @@
 # Career Quest
 
-Career Quest is Wanda Khathide’s interactive portfolio. Explore Questwood, a pixel-art RPG village, to learn about Wanda’s work in analytics engineering, background in computer science and informatics, and projects in programming and data science.
+Career Quest is Vusumuzi Wanda Khathide’s interactive portfolio. Explore Questwood, a pixel-art RPG village, to learn about Wanda’s work in analytics engineering, background in computer science and informatics, and projects in programming and data science.
 
 ## Explore Questwood
 
