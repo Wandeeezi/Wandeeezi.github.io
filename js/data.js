@@ -1,5 +1,5 @@
 export const profile = {
-  name: 'Wanda Khathide',
+  name: 'Vusumuzi Wanda Khathide',
   role: 'Intermediate Analytics Engineer',
   company: 'Nedbank',
   department: 'Commercialisation, Insights & Analytics — Personal and Private Banking Finance.',
