@@ -76,8 +76,8 @@ export const locations = [
   { id: 'experience', name: 'Career Guild', section: 'Professional experience', icon: 'sword', color: '#e8a478', x: 221, y: 93, kind: 'guild', dialogue: 'Follow the main storyline through two chapters at Nedbank.' },
   { id: 'education', name: 'Academy', section: 'Education', icon: 'book', color: '#8db3ce', x: 120, y: 101, kind: 'house', dialogue: 'Explore completed studies and the next academic milestone.' },
   { id: 'skills', name: 'Skill Shrine', section: 'Technical skills', icon: 'gem', color: '#8fcca4', x: 318, y: 102, kind: 'shrine', dialogue: 'Explore four branches of the skill tree.' },
-  { id: 'projects', name: 'Quest Board', section: 'Personal projects', icon: 'scroll', color: '#e1ba77', x: 108, y: 200, kind: 'board', dialogue: 'Read about Wanda’s programming experiments and data science projects.' },
+  { id: 'projects', name: 'Quest Board', section: 'Personal projects', icon: 'scroll', color: '#e1ba77', x: 108, y: 200, kind: 'board', dialogue: 'Read about Vusumuzi’s programming experiments and data science projects.' },
   { id: 'achievements', name: 'Achievement Hall', section: 'Certifications and milestones', icon: 'cup', color: '#e2bd72', x: 318, y: 205, kind: 'hall', dialogue: 'Browse milestones and certifications.' },
-  { id: 'contact', name: 'Communication Tower', section: 'Contact', icon: 'tower', color: '#b5a6db', x: 384, y: 154, kind: 'tower', dialogue: 'Find Wanda’s professional links here.' },
+  { id: 'contact', name: 'Communication Tower', section: 'Contact', icon: 'tower', color: '#b5a6db', x: 384, y: 154, kind: 'tower', dialogue: 'Find Vusi’s professional links here.' },
 ];
 
